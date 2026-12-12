@@ -1,0 +1,9 @@
+gold_sense_group,method,n_lemmas,mean_bcubed_f1,share_k2
+1,kmeans,74,0.669,0.703
+1,ward,74,0.643,0.635
+2,kmeans,645,0.662,0.74
+2,ward,645,0.64,0.657
+3–4,kmeans,755,0.572,0.645
+3–4,ward,755,0.553,0.645
+5+,kmeans,870,0.425,0.562
+5+,ward,870,0.41,0.569

@@ -1,0 +1,10 @@
+gold_sense_group,method,n_lemmas,mean_bcubed_f1
+2,kmeans,645,0.662
+2,ward,645,0.64
+2,single_cluster,645,0.8630456694334586
+3–4,kmeans,755,0.572
+3–4,ward,755,0.553
+3–4,single_cluster,755,0.5641542684076657
+5+,kmeans,870,0.425
+5+,ward,870,0.41
+5+,single_cluster,870,0.3560248356254119
